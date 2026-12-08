@@ -1,0 +1,32 @@
+*{
+    margin: 0;
+}
+
+h1{
+    color: red;
+    text-align: center;
+}
+nav{
+    background-color: black;
+    padding: 5px;
+}
+ul{
+    list-style-type: none;
+    display: flex;
+}
+
+li{
+    margin-right: 15px;
+}
+
+a{
+    color: azure;
+    text-decoration: none;
+    padding: 10px;
+    display: inline-block;
+}
+
+a:hover{
+    color: red;
+    transform: scale(1.4);
+}
